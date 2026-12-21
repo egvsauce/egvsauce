@@ -7,6 +7,15 @@
 I love to find solutions to real-world problems and to learn new ways of doing things!
 I've always love computers since I was a kid, so becoming a Software Engineer always felt right. When I'm not coding or learning new skills, I love to play guitar/piano and make music. Feel free to take a listen! Also check out my site below:
 
+## 🌱 I'm Currently Working on
+### LOOM Player
+A cross between drawing and music. A Beginner-friendly web-based DAW for making music in an unconventional way. Free to play, no sign up. Have fun!
+###
+[![LOOM Player](https://img.shields.io/badge/LOOM-gray?style=for-the-badge)](https://loomplayer.vercel.app/)
+
+## Feel free to reach out!
+### ethankontakt@gmail.com
+
 
 ## 🔭 Software Engineer Portfolio and Music
 
@@ -65,15 +74,6 @@ I've always love computers since I was a kid, so becoming a Software Engineer al
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 
 
-
-## 🌱 I'm Currently Working on
-### LOOM Player
-A cross between drawing and music. A Beginner-friendly web-based DAW for making music in an unconventional way. Free to play, no sign up. Have fun!
-###
-[![LOOM Player](https://img.shields.io/badge/LOOM-gray?style=for-the-badge)](https://loomplayer.vercel.app/)
-
-## Feel free to reach out!
-### ethankontakt@gmail.com
 <!--
 **egvsauce/egvsauce** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
