@@ -69,8 +69,7 @@ I've always love computers since I was a kid, so becoming a Software Engineer al
 ## 🌱 I'm Currently Working on
 ### LOOM Player
 A cross between drawing and music. A Beginner-friendly web-based DAW for making music in an unconventional way. Free to play, no sign up. Have fun!
-
-
+[![LOOM Player](https://img.shields.io/badge/LOOM-gray?style=for-the-badge)](https://loomplayer.vercel.app/)
 ## Feel free to reach out!
 ### ethankontakt@gmail.com
 <!--
